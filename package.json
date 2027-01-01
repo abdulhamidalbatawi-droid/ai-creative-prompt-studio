@@ -1,0 +1,22 @@
+{
+  "name": "ai-creative-prompt-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "All-in-One AI Prompt Engineering & Creative Production Platform (Web, Android Capacitor, Node.js Backend)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace @acps/web run dev",
+    "dev:server": "npm --workspace @acps/server run dev",
+    "build:web": "npm --workspace @acps/web run build",
+    "build:server": "npm --workspace @acps/server run build",
+    "build": "npm run build:server && npm run build:web",
+    "cap:sync": "npm --workspace @acps/web run cap:sync",
+    "cap:open": "npm --workspace @acps/web run cap:open"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
