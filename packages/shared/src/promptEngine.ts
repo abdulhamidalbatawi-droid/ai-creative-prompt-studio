@@ -64,10 +64,7 @@ ${input.instructions.trim() || 'Kerjakan secara berurutan, jelas, dan tidak ambi
 
   if (mode === 'advanced' || mode === 'expert' || input.workflow.trim()) {
     sections.push(`# WORKFLOW (TAHAPAN KERJA)
-${input.workflow.trim() || '1. Pahami tujuan dan bahan.
-2. Susun kerangka utama.
-3. Kembangkan isi sesuai batasan.
-4. Lakukan pemeriksaan konsistensi.'}`);
+${input.workflow.trim() || '1. Pahami tujuan dan bahan.\n2. Susun kerangka utama.\n3. Kembangkan isi sesuai batasan.\n4. Lakukan pemeriksaan konsistensi.'}`);
   }
 
   sections.push(`# OUTPUT FORMAT
@@ -81,16 +78,12 @@ Bidang keilmuan Islam: ${input.islamicDiscipline}` : ''));
     constraintLines.push(SCIENTIFIC_STANDARDS_BLOCK);
   }
   sections.push(`# CONSTRAINTS (BATASAN)
-${constraintLines.join('
-
-') || 'Hindari klaim tanpa dasar dan jangan menambahkan instruksi yang saling bertentangan.'}`);
+${constraintLines.join('\n\n') || 'Hindari klaim tanpa dasar dan jangan menambahkan instruksi yang saling bertentangan.'}`);
 
   sections.push(`# QUALITY REQUIREMENTS (STANDAR KUALITAS)
 ${input.qualityRequirements.trim() || 'Jelas, akurat, sistematis, sesuai tingkat pembaca, dan siap digunakan ulang.'}`);
   sections.push(`# VALIDATION CRITERIA (KRITERIA VALIDASI)
 ${input.validationCriteria.trim() || 'Pastikan seluruh bagian output lengkap, tidak ada informasi yang dikarang, dan format sesuai permintaan.'}`);
 
-  return sections.join('
-
-');
+  return sections.join('\n\n');
 }

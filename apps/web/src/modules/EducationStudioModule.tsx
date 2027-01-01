@@ -30,10 +30,7 @@ export function EducationStudioModule({ onSave, onNotify }: Props) {
     inputMaterials: 'Gunakan materi yang diberikan pengguna; bila ada ibarat/teks sumber Arab, pisahkan teks asli, terjemahan, dan penjelasan.',
     instructions: `${MODE_GUIDE[eduMode]}
 Sertakan evaluasi sejumlah ${questionCount} soal (${questionForm}) lengkap dengan kunci jawaban dan rubrik penilaian.`,
-    workflow: '1. Peta tujuan belajar.
-2. Uraian materi bertahap.
-3. Contoh soal & pembahasan.
-4. Bank soal & rubrik penilaian.',
+    workflow: '1. Peta tujuan belajar.\n2. Uraian materi bertahap.\n3. Contoh soal & pembahasan.\n4. Bank soal & rubrik penilaian.',
     outputFormat: 'Bagian Materi, Ringkasan Poin Kunci, Contoh, Soal Latihan, Kunci Jawaban, dan Rubrik.',
     constraints: 'Sesuaikan tingkat kesulitan dengan Mode yang dipilih. Jangan mengarang dalil atau kaidah yang tidak berdasar.',
     qualityRequirements: 'Mudah dipahami, sistematis, dan siap dipakai mengajar.',

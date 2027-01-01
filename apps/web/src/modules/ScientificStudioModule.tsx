@@ -37,10 +37,7 @@ Tujuan: ${objective || 'Menyajikan analisis objektif berbasis sumber yang dapat 
 ${structure}
 
 Pisahkan secara jelas fakta, pendapat ulama/pakar, dan hipotesis.`,
-    workflow: '1. Verifikasi bahan yang diberikan.
-2. Susun outline logis.
-3. Kembangkan isi per bagian dengan penanda [PERLU VERIFIKASI] bila data belum lengkap.
-4. Audit seluruh kutipan.',
+    workflow: '1. Verifikasi bahan yang diberikan.\n2. Susun outline logis.\n3. Kembangkan isi per bagian dengan penanda [PERLU VERIFIKASI] bila data belum lengkap.\n4. Audit seluruh kutipan.',
     outputFormat: `${docType} lengkap dengan sitasi ${citation}.`,
     constraints: SCIENTIFIC_STANDARDS_BLOCK,
     qualityRequirements: 'Bahasa baku akademik, argumentasi runtut, bebas klaim tanpa rujukan.',

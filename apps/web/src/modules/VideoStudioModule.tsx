@@ -60,9 +60,7 @@ export function VideoStudioModule({ onSave, onNotify }: Props) {
 - Musik/SFX: ${s.audio || '-'}
 - Prompt Gambar/Video: ${style}, ${s.visual || '[deskripsikan adegan]'}, ${s.camera}, ${s.lighting}, rasio ${ratio}`
       )
-      .join('
-
-');
+      .join('\n\n');
 
     return `# MASTER VIDEO PROMPT
 Judul: ${title}
